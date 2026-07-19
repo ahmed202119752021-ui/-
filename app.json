@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "صيدليتي",
+    "slug": "sydalia-app",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.ahmed.sydalia"
+    }
+  }
+}
